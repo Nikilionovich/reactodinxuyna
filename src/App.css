@@ -1,0 +1,71 @@
+:root {
+  --bg: #f5f7fa;
+  --text: #333;
+  --card-bg: #fff;
+  --border: #e1e4e8;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+hr {
+  margin: 2rem 0;
+  border: none;
+  border-top: 2px dashed #aaa;
+}
+
+pre {
+  background: #eef;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+/* Card 1 */
+.card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  max-width: 300px;
+}
+.card-image { width: 100%; height: 180px; object-fit: cover; }
+.card-content { padding: 15px; }
+
+/* User List 2 */
+.user-list { display: flex; gap: 15px; flex-wrap: wrap; }
+.user-card {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--card-bg); padding: 10px 15px;
+  border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+.user-avatar { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+
+/* Theme 3 */
+.theme-grid { display: flex; gap: 20px; flex-wrap: wrap; }
+
+/* OZON 4 */
+.ozon-grid { display: flex; gap: 20px; flex-wrap: wrap; }
+.ozon-card {
+  background: #fff; border: 1px solid #e0e0e0;
+  border-radius: 12px; padding: 15px; width: 240px;
+}
+.ozon-title { margin: 0 0 10px; font-size: 1rem; }
+.ozon-price-block { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.ozon-final-price { font-size: 1.4rem; font-weight: bold; color: #f91155; }
+.ozon-discount-block { display: flex; flex-direction: column; }
+.ozon-original-price { text-decoration: line-through; color: #999; font-size: 0.9rem; }
+.ozon-discount { background: #f91155; color: #fff; padding: 2px 6px; border-radius: 4px; font-size: 0.75rem; width: fit-content; }
+.ozon-details p { margin: 5px 0; font-size: 0.9rem; color: #555; }
